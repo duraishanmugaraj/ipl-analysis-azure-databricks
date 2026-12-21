@@ -16,5 +16,3 @@ An Azure data pipeline for Indian Premier League team, player, match, and ball-b
 1. Provision Azure Data Factory, Azure Databricks, and Azure Data Lake Storage Gen2. Configure the Data Factory linked service and update both notebook paths for your workspace.
 2. Upload `Team.csv`, `Player.csv`, `Match.csv`, `Player_match.csv`, and `Ball_By_Ball.csv` to the raw storage location. Configure the `/mnt/ipl-data/` paths using [the mounting notebook](Mounting.py) as a reference. Keep credentials in a secret store.
 3. Run `ipl-data-pipeline`. Check `processed/` for Delta tables and `presentation/` for reports. The notebooks overwrite existing outputs, so use a dedicated destination.
-
-[Azure service icons](https://learn.microsoft.com/en-us/azure/architecture/icons/) by Microsoft.
