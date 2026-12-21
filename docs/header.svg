@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title desc">
+<title id="title">IPL Analysis on Azure Databricks</title>
+<desc id="desc">Cricket data pipelines and Delta Lake reporting</desc>
+<rect width="960" height="200" rx="20" fill="#0d192a"/>
+<path d="M0 154H960M660 0v200m32-200v200m32-200v200m32-200v200m32-200v200m32-200v200m32-200v200m32-200v200" stroke="#192b41" fill="none"/>
+<path d="M45 54h38" stroke="#60e4cd" stroke-width="4" stroke-linecap="round"/>
+<g font-family="system-ui, sans-serif">
+  <text x="45" y="108" fill="#f5f8ff" font-size="39" font-weight="700">IPL Analysis on Azure Databricks</text>
+  <text x="45" y="145" fill="#afc5df" font-size="20">Cricket data pipelines and Delta Lake reporting</text>
+</g>
+<g fill="none" stroke="#60e4cd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="815" cy="100" r="47"/><path d="M783 67l64 66m-74-55 64 66m-43-88 64 66" stroke-dasharray="4 6"/></g>
+</svg>
